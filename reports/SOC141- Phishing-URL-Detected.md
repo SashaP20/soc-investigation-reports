@@ -38,7 +38,7 @@ Firewall Log:
 
 
  ## 4. Access Verification
-    The malicious URL was accessed from the internal network. The proxy allowed the request, and both proxy and firewall logs show the connection from EmilyComp(172.16.17.49)
+ The malicious URL was accessed from the internal network. The proxy allowed the request, and both proxy and firewall logs show the connection from EmilyComp(172.16.17.49)
 
 ## 5. Containment
 ![EDR containment](../images/SOC141/edr-containment.png).
