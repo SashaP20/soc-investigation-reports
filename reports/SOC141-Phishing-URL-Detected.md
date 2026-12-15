@@ -31,7 +31,7 @@ Firewall Log:
 
 ## 3. URL Analysis
 
-  ![VirusTotal URL request](../images/SOC141/virustotal-url.png).
+  ![VirusTotal URL request](../images/SOC141/virustotal-url.png)
   - The request URL was analyzed in virustotal: 11/93 vendors flagged it as malicious
   - The scan shows the domain currently resolving to 195.24.68.4 this differs from the IP seen in the 2021 logs. which is expected as DNS records change over time.
   - Verdict: Malicious.
@@ -41,7 +41,7 @@ Firewall Log:
  The malicious URL was accessed from the internal network. The proxy allowed the request, and both proxy and firewall logs show the connection from EmilyComp(172.16.17.49)
 
 ## 5. Containment
-![EDR containment](../images/SOC141/edr-containment.png).
+![EDR containment](../images/SOC141/edr-containment.png)
 
 The affected host EmilyComp (172.16.17.49) was isolated from the network.
 
