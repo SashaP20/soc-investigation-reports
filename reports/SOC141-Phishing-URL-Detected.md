@@ -20,7 +20,7 @@ Proxy Log:
 ![Proxy Log](../images/SOC141/log-proxy.png)
 
 Firewall Log:
-![Proxy Log](../images/SOC141/log-firewall.png)
+![Firewall Log](../images/SOC141/log-firewall.png)
 
 **findings:**
 - 2 events found.
