@@ -1,6 +1,8 @@
+# SOC141 - Phishing URL Detected
+
 ![SOC141 alert details](../images/SOC141/alert-details.png)
 
-##1. Alert Details
+## 1. Alert Details
 - Username: ellie
 - Hostname: EmilyComp
 - Source IP: 172.16.17.49
@@ -11,7 +13,7 @@
 - Destination Hostname: mogagrocol.ru
 
 
-##2. Log Analysis
+## 2. Log Analysis
 I search Log Management for the destination IP 91.189.114.8 to check whether other hosts connected to it and to review the connection details.
 
 Proxy Log:
@@ -25,4 +27,19 @@ Firewall Log:
 - Both originate from 172.16.17.49 (EmilyComp), source port 55662, destination port 80.
 - The firewall and proxy logs show the same connection.
 - No other internal host connected to this destination.
-  
+
+
+## 3. URL Analysis
+
+  ![VirusTotal URL request](../images/SOC141/virustotal-url.png).
+  - The request URL was analyzed in virustotal: 11/93 vendors flagged it as malicious
+  - The scan shows the domain currently resolving to 195.24.68.4 this differs from the IP seen in the 2021 logs. which is expected as DNS records change over time.
+  - Verdict: Malicious.
+
+
+ ## 4. Access Verification
+    The malicious URL was accessed from the internal network. The proxy allowed the request, and both proxy and firewall logs show the connection from EmilyComp(172.16.17.49)
+
+## 5. Containment
+
+    
