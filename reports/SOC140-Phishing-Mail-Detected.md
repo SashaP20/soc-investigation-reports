@@ -8,5 +8,11 @@
 - Destination Address: mark@letsdefend.io
 - Event Time: 2021-03-21 12:26:57 (UTC+3)
 
-  ## 2. Email Analysis
+## 2. Email Analysis
 ![Email details](../images/SOC140/email-details.png)
+- Content: generic, urgent message ("Open it now") with the password "infected"; suspicious.
+- Attachment: 72c812cf21909a48eb9cceb9e04b865d
+- Email Security action: Unknown (Delivery not confirmed).
+
+## 3. Attachment Analysis
+![VirusTotal Detection](../images/SOC140/virustotal-detection.png)
