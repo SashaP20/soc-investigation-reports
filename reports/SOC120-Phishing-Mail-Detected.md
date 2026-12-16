@@ -12,3 +12,10 @@
 
 ## 2. Email Analysis
 ![Email Details](../images/SOC120/email-details.png)
+- Content: short, benign message asking to arrange a meeting.
+- Attachment: none.
+- Links: none.
+
+
+## 3. Verdict
+- verdict: False Positive. Legitimate internal email with no attachment, no links and no suspicious content.
