@@ -8,3 +8,7 @@
 - Sender: john@letsdefend[.]io
 - Recipient: susie@letsdefend[.]io
 - Device Action: Allowed
+
+
+## 2. Email Analysis
+![Email Details](../images/SOC120/email-details.png)
