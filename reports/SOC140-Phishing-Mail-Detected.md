@@ -2,3 +2,4 @@
 
 ## 1. Alert Details
 ![SOC140 alert details](../images/SOC140/alert-details.png)
+
