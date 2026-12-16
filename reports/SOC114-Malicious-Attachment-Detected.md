@@ -11,4 +11,4 @@
 - MITRE ATT&CK: T1598.001
 
   ## 2. Email Analysis
-  <img width="887" height="1041" alt="image" src="https://github.com/user-attachments/assets/e4d10130-f1b7-473f-961b-5b854ef05822" />
+![Email Details](../images/SOC114/email-details.png)
