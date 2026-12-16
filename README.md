@@ -4,3 +4,4 @@ Investigation reports from LetsDefend lab exercies
 ## Reports
 - [SOC141 - Phishing URL Detected](reports/SOC141-Phishing-URL-Detected.md): a user accessed a phishing URL allowed by the proxy; host contained via EDR.
 - [SOC140 - Phishing Mail Detected - Suspicious Task Scheduler](reports/SOC140-Phishing-Mail-Detected.md): Phishing email with a malicious attachment.
+- [SOC120 - Phishing Mail Detected - Internal to Internal]: Internal email.
