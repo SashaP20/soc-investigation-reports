@@ -9,3 +9,4 @@
 - Event Time: 2021-03-21 12:26:57 (UTC+3)
 
   ## 2. Email Analysis
+![Email details](../images/SOC140/email-details.png)
