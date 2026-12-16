@@ -10,5 +10,14 @@
 - Device Action: Allowed
 - MITRE ATT&CK: T1598.001
 
-  ## 2. Email Analysis
+## 2. Email Analysis
 ![Email Details](../images/SOC114/email-details.png)
+
+- Content: suspicious message, attachment with password "infected".
+- Attachment: c9ad9506bcccfaa987ff9fc11b91698d
+- Email Security action: Unknown
+
+## 3. Attachment Analysis
+![Attachment Analysis](../images/SOC114/virustotal-analysis.png)
+
+
