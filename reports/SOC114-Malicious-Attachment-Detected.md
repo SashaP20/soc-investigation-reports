@@ -38,6 +38,13 @@
 ![Raw log](../images/SOC114/raw-log.png)
 ![Log Management proxy event](../images/SOC114/log-management.png)
 
+- Log Management shows a Proxy sent from 172.16.17[.]45 at 2021-01-31 15:15:45 to 5.135.143[.]133:433
+- The raw log shows EQNEDT32.EXE (parent process: excel.exe) sending a GET request to hxxp://andaluciabeach[.]net/image/network.exe; the request was allowed.
+- Result: Opened. The attachment was opened and exploited
+  
+## 5. Containment
+
+![EDR containment](../images/SOC114/edr-containment.png)
 
 
 
