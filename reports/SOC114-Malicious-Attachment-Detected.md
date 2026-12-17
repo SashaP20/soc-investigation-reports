@@ -46,6 +46,23 @@
 
 ![EDR containment](../images/SOC114/edr-containment.png)
 
+- Host 172.16.17[.]45 was isolated using EDR.
+  
 
+## 6. Indicators of Compromise
+- Sender: accounting@cmail[.]carleton[.]ca
+- Sender Domain: cmail[.]carleton[.]ca
+- SMTP IP: 49.234.43[.]39
+- MD5: c9ad9506bcccfaa987ff9fc11b91698d
+- SHA-256: 44e65a641fb970031c5efed324676b5018803e0a768608d3e186152102615795
+- URL: hxxp://andaluciabeach[.]net/image/network.exe
+- Domain: www.andaluciabeach[.]net
+- Victim host: 172.16.17[.]45
 
+## 7. Verdict and Recommendations
 
+- Verdict: True Positive. Phishing email with a malicious attachment exploiting CVE-2017-11882; the host requested the payload URL. host contained.
+- Recommendations:
+- Block the sender, sender domain and the file hash.
+- Investigate the contained host for network.exe or other dropped files before reconnecting it.
+- Patch Microsoft Office against CVE-2017-11882.
