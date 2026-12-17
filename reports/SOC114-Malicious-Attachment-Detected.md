@@ -20,4 +20,16 @@
 ## 3. Attachment Analysis
 ![Attachment Analysis](../images/SOC114/virustotal-analysis.png)
 
+- VirusTotal: 36/62 vendors flagged the file as malicious
+- Exploit: CVE-2017-11882 (Microsoft Office Equation Editor); the file drops and executes another file.
+- Verdict: Malicious
+
+![VirusTotal relations](../images/SOC114/virustotal-relations.png)
+
+## 4. Delivery and Containment
+- Device action is Allowed, so the email was delivered to the recipient.
+- The malicious email was deleted from the recipient's mailbox.
+
+
+
 
