@@ -26,9 +26,18 @@
 
 ![VirusTotal relations](../images/SOC114/virustotal-relations.png)
 
-## 4. Delivery and Containment
-- Device action is Allowed, so the email was delivered to the recipient.
+- Contacted URL: hxxp://andaluciabeach[.]net/image/network.exe
+- Contacted domain: www.andaluciabeach[.]net
+
+
+## 4. Delivery and Execution check
+
+- device action is allowed, so the email was delivered to the recipient.
 - The malicious email was deleted from the recipient's mailbox.
+
+![Raw log](../images/SOC114/raw-log.png)
+![Log Management proxy event](../images/SOC114/log-management.png)
+
 
 
 
